@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Changed
+
+- Licensed under the Apache License 2.0 (`Apache-2.0`); it was MIT.
+
 ### Added
 
 - Initial project scaffold: `mix.exs` (app `:scry_olap`, `{:scry_core, path: "../scry_core"}` a real, unscoped dependency until `scry_core` is published to Hex), `.credo.exs`/`.formatter.exs`/`.tool-versions`, `AGENTS.md`/`CLAUDE.md`.
